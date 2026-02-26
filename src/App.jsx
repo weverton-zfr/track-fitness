@@ -1,8 +1,13 @@
+import NavBar from "components/layout/NavBar"
+import { Outlet } from "react-router-dom"
+
 const App = () => {
   return (
     <>
-      <h1>Hello World!</h1>
+      <NavBar/>
+      <Outlet/>
     </>
+        
   )
 }
 
